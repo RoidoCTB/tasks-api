@@ -1,0 +1,36 @@
+{
+  "name": "tasks-api",
+  "version": "1.0.0",
+  "description": "Express.js Tasks API with Auth, Email Verification, and CRUD",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "bcryptjs": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "jsonwebtoken": "*",
+    "nodemailer": "*",
+    "zod": "*"
+  },
+  "devDependencies": {
+    "@prisma/client": "^6.19.3",
+    "@types/bcryptjs": "*",
+    "@types/cors": "*",
+    "@types/express": "*",
+    "@types/jsonwebtoken": "*",
+    "@types/node": "*",
+    "@types/nodemailer": "*",
+    "prisma": "^6.19.3",
+    "ts-node-dev": "*",
+    "typescript": "*"
+  }
+}
