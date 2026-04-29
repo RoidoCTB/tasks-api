@@ -1,10 +1,10 @@
-# 📋 Tasks API
+#  Tasks API
 
 A backend REST API built with **Express.js**, **TypeScript**, **Prisma**, and **PostgreSQL** featuring full authentication (Signup, Email Verification, Login with JWT) and a Tasks CRUD module linked to authenticated users.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Signup** with Zod schema validation + email verification via Nodemailer
 - **Email Verification** using a secure random token
@@ -15,7 +15,7 @@ A backend REST API built with **Express.js**, **TypeScript**, **Prisma**, and **
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Tech |
 |-------|------|
@@ -28,7 +28,7 @@ A backend REST API built with **Express.js**, **TypeScript**, **Prisma**, and **
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -46,7 +46,7 @@ prisma/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### 1. Clone and install dependencies
 
@@ -101,9 +101,9 @@ Server runs at `http://localhost:8000`
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
-### 🔑 Authentication
+###  Authentication
 
 | Method | Endpoint | Description | Auth Required |
 |--------|----------|-------------|---------------|
@@ -113,7 +113,7 @@ Server runs at `http://localhost:8000`
 | `POST` | `/api/auth/v1/refresh-token` | Rotate access + refresh tokens | No |
 | `POST` | `/api/auth/v1/logout` | Revoke refresh token | Yes |
 
-### 📋 Tasks (all protected — requires `Authorization: Bearer <accessToken>`)
+###  Tasks (all protected — requires `Authorization: Bearer <accessToken>`)
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -125,7 +125,7 @@ Server runs at `http://localhost:8000`
 
 ---
 
-## 📬 Request / Response Examples
+##  Request / Response Examples
 
 ### POST `/api/auth/v1/signup`
 ```json
@@ -189,7 +189,7 @@ Server runs at `http://localhost:8000`
 
 ---
 
-## 🗃️ Database Schema
+##  Database Schema
 
 ```prisma
 model User {
@@ -217,7 +217,7 @@ model Task {
 
 ---
 
-## 🏗️ Build for Production
+##  Build for Production
 
 ```bash
 npm run build    # Compiles TypeScript to dist/
